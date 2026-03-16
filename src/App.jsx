@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from 'react';
 import Navbar from './components/Navbar';
-import Hero from './components/Hero';
 
 function App() {
   const [links, setLinks] = useState(() => {
@@ -19,7 +18,6 @@ function App() {
   return (
     <div className="app">
       <Navbar />
-      <Hero />
     </div>
   );
 }
